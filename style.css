@@ -6,3 +6,6 @@
 .products .product button{width:100%;min-height:48px;align-self:end;margin:0}
 
 .hero .art{position:relative;min-height:0;background:#e5a0ad}.hero .art img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center}.hero .copy{background:#efa8b1}@media(max-width:700px){.hero .art{aspect-ratio:3/2}.hero .art img{object-fit:contain}}
+
+/* Cierre de marca */
+.about{padding:44px 6%}.about h2{margin:12px 0 20px;font-size:clamp(30px,4vw,42px)}.about .essence-tagline{margin-top:18px;font-family:Georgia,serif;font-style:italic;font-size:20px}.site-footer{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:26px 6% 20px}.site-footer .brand-logo{width:180px;height:125px}.site-footer p{margin:0}.site-footer nav{justify-content:center;align-items:center;gap:24px;color:var(--red)}.site-footer nav button{background:none;color:var(--red);padding:0;font:inherit;box-shadow:none}.site-footer nav button:hover{text-decoration:underline;transform:none}.footer-copy{border-top:1px solid var(--pink);width:100%;max-width:850px;padding-top:18px;margin-top:10px;font-size:13px}@media(max-width:600px){.site-footer nav{gap:16px}.about{padding:36px 6%}}
